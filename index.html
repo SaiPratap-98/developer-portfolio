@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="My personal developer portfolio showcasing my skills, projects, and experience.">
+
+    <title>My Developer Portfolio</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+
+            <h1>My Developer Portfolio</h1>
+
+            <nav aria-label="Main navigation">
+
+                <button id="menu-toggle"
+                        type="button"
+                        aria-label="Toggle navigation menu"
+                        aria-expanded="false">
+                    ☰
+                </button>
+
+                <div id="nav-links">
+                    <a href="#about-me">About Me</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#skills">Skills</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+            </nav>
+
+        </div>
+    </header>
+
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- About Me -->
+        <section id="about-me">
+
+            <h2>About Me</h2>
+
+            <p>
+                Hello! I am a passionate software developer who enjoys
+                creating reliable, user-friendly, and responsive
+                applications. I enjoy learning new technologies and
+                solving real-world problems through software.
+            </p>
+
+        </section>
+
+
+        <!-- Projects -->
+        <section id="projects">
+
+            <h2>My Projects</h2>
+
+            <!-- Project Filters -->
+            <div class="project-filters"
+                 aria-label="Project filters">
+
+                <button type="button"
+                        class="filter-btn active"
+                        data-filter="all">
+                    All
+                </button>
+
+                <button type="button"
+                        class="filter-btn"
+                        data-filter="web">
+                    Web
+                </button>
+
+                <button type="button"
+                        class="filter-btn"
+                        data-filter="other">
+                    Other
+                </button>
+
+            </div>
+
+
+            <!-- Project Cards -->
+            <div class="project-container">
+
+                <article class="project-card"
+                         data-category="web">
+
+                    <div class="project-image"
+                         role="img"
+                         aria-label="Library Management System project">
+                        📚
+                    </div>
+
+                    <h3>Library Management System</h3>
+
+                    <p>
+                        A system for managing books, users, borrowing,
+                        searching, and returning books.
+                    </p>
+
+                    <p>
+                        <strong>Technologies:</strong>
+                        C#, .NET, SQL
+                    </p>
+
+                </article>
+
+
+                <article class="project-card"
+                         data-category="web">
+
+                    <div class="project-image"
+                         role="img"
+                         aria-label="Personal Portfolio Website project">
+                        💻
+                    </div>
+
+                    <h3>Personal Portfolio Website</h3>
+
+                    <p>
+                        A responsive website designed to showcase my
+                        skills, projects, and experience.
+                    </p>
+
+                    <p>
+                        <strong>Technologies:</strong>
+                        HTML, CSS, JavaScript
+                    </p>
+
+                </article>
+
+
+                <article class="project-card"
+                         data-category="other">
+
+                    <div class="project-image"
+                         role="img"
+                         aria-label="Software Development project">
+                        ⚙️
+                    </div>
+
+                    <h3>Software Development Project</h3>
+
+                    <p>
+                        A sample software project demonstrating
+                        programming, database, and problem-solving skills.
+                    </p>
+
+                    <p>
+                        <strong>Technologies:</strong>
+                        C#, .NET, SQL Server
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- Skills -->
+        <section id="skills">
+
+            <h2>My Skills</h2>
+
+            <ul class="skills-list">
+                <li>C#</li>
+                <li>ASP.NET Core</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>SQL Server</li>
+                <li>Entity Framework</li>
+                <li>Git and GitHub</li>
+            </ul>
+
+        </section>
+
+
+        <!-- Contact -->
+        <section id="contact">
+
+            <h2>Contact Me</h2>
+
+            <form id="contact-form" novalidate>
+
+                <div class="form-group">
+
+                    <label for="name">Name:</label>
+
+                    <input type="text"
+                           id="name"
+                           name="name"
+                           placeholder="Enter your name"
+                           required
+                           aria-describedby="name-error">
+
+                    <small id="name-error"
+                           class="error-message">
+                    </small>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">Email:</label>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your email"
+                           required
+                           aria-describedby="email-error">
+
+                    <small id="email-error"
+                           class="error-message">
+                    </small>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">Message:</label>
+
+                    <textarea id="message"
+                              name="message"
+                              rows="6"
+                              placeholder="Enter your message"
+                              required
+                              aria-describedby="message-error"></textarea>
+
+                    <small id="message-error"
+                           class="error-message">
+                    </small>
+
+                </div>
+
+
+                <button type="submit"
+                        class="submit-btn">
+                    Send Message
+                </button>
+
+                <p id="form-success"
+                   class="success-message"
+                   role="status">
+                </p>
+
+            </form>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            &copy; 2026 My Developer Portfolio.
+            All rights reserved.
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
